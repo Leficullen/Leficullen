@@ -13,7 +13,9 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=ee6f45&color_dots=2a2060,5a2a6e,b53a67,ee6f45,ffb84e
-      - uses: crazy-max/github-pages-deploy-action@v4
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          branch: output
-          folder: dist
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
