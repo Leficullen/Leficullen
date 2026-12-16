@@ -23,6 +23,10 @@
 
 <img height="200" src="https://streak-stats.demolab.com/?user=Leficullen&hide_border=true&background=1b1240&ring=ee6f45&fire=ffb84e&currStreakNum=ffeeb8&sideNums=ffeeb8&currStreakLabel=ffb84e&sideLabels=ffeeb8&dates=b53a67&border_radius=12" />
 
+<br/>
+<br/>
+<img src="https://raw.githubusercontent.com/Leficullen/Leficullen/output/snake.svg" width="100%"/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:ee6f45,50:b53a67,100:1b1240" width="100%"/>
 
 </div>
