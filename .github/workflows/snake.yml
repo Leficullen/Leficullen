@@ -1,19 +1,27 @@
 name: Generate Snake
+
 on:
-  schedule: [{ cron: "0 0 * * *" }]
+  schedule:
+    - cron: "0 0 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      - name: Generate snake SVGs
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=ee6f45&color_dots=2a2060,5a2a6e,b53a67,ee6f45,ffb84e
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+            dist/snake-dark.svg?color_snake=#ffeeb8&color_dots=#2a2060,#5a2a6e,#b53a67,#ee6f45,#ffb84e
+            dist/snake.svg?color_snake=#ee6f45&color_dots=#ebe5f2,#e58ab0,#b53a67,#7a2a6e,#3b2478
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
