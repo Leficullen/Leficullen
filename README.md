@@ -11,13 +11,13 @@
 
 <img src="leficullen-intro.svg" alt="Leficullen - Building, Designing, Vibing. Information Systems @ Universitas Indonesia" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FFB84E&center=true&vCenter=true&width=420&lines=Building;Designing;Vibing" alt="typing"/>
-
+<br/>
 <br/>
 
-<img src="https://skillicons.dev/icons?i=react,django,flutter,python,figma,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,django,flutter,python,figma&theme=dark" />
 
-<br/><br/>
+<br/>
+<br/>
 
 <img height="200" src="https://github-readme-stats.vercel.app/api?username=Leficullen&show_icons=true&hide_border=true&bg_color=1b1240&title_color=ffb84e&text_color=ffeeb8&icon_color=ee6f45&border_radius=12" />
 
