@@ -25,7 +25,11 @@
 
 <br/>
 <br/>
-<img src="https://raw.githubusercontent.com/Leficullen/Leficullen/output/snake.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leficullen/Leficullen/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leficullen/Leficullen/output/snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Leficullen/Leficullen/output/snake.svg" width="100%">
+</picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:ee6f45,50:b53a67,100:1b1240" width="100%"/>
 
