@@ -19,9 +19,9 @@
 <br/>
 <br/>
 
-<img height="200" src="https://github-readme-stats.vercel.app/api?username=Leficullen&show_icons=true&hide_border=true&bg_color=1b1240&title_color=ffb84e&text_color=ffeeb8&icon_color=ee6f45&border_radius=12" />
+<img height="200" width="full" src="https://github-readme-stats.vercel.app/api?username=Leficullen&show_icons=true&hide_border=true&bg_color=1b1240&title_color=ffb84e&text_color=ffeeb8&icon_color=ee6f45&border_radius=12" />
 
-<img height="200" src="https://streak-stats.demolab.com/?user=Leficullen&hide_border=true&background=1b1240&ring=ee6f45&fire=ffb84e&currStreakNum=ffeeb8&sideNums=ffeeb8&currStreakLabel=ffb84e&sideLabels=ffeeb8&dates=b53a67&border_radius=12" />
+<img height="200" width="full" src="https://streak-stats.demolab.com/?user=Leficullen&hide_border=true&background=1b1240&ring=ee6f45&fire=ffb84e&currStreakNum=ffeeb8&sideNums=ffeeb8&currStreakLabel=ffb84e&sideLabels=ffeeb8&dates=b53a67&border_radius=12" />
 
 <br/>
 <br/>
